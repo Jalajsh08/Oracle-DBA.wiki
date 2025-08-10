@@ -121,3 +121,93 @@ Answer: COMMAND - `select first_name from employees where commission_pct is null
 <img width="1918" height="1013" alt="image" src="https://github.com/user-attachments/assets/7d60fd39-26e0-4eef-8145-ce1356311a9f" />
 
 ## Assignemnt Number 2 [ 09-Aug-2025 ]
+
+Question 1: Display the first name in uppercase for all employees.
+
+Answer: COMMAND - `select first_name,upper (first_name) from employees;`
+
+<img width="1918" height="1017" alt="image" src="https://github.com/user-attachments/assets/f70fbefb-1366-42bd-b32f-81ccef48f21a" />
+
+Question 2: Show the last name in lowercase for all employees whose salary is greater than 10000.
+
+Answer: COMMAND - `select last_name,lower (last_name),salary from employees where salary>10000;`
+
+<img width="1918" height="1015" alt="image" src="https://github.com/user-attachments/assets/9e2f24a6-7503-471e-884a-0c99d9e4ae96" />
+
+Question 3: Display employee full names in the format LAST_NAME, First_Name.
+
+Answer: COMMAND - `select last_name|| ' ' ||first_name "full_name" from employees;`
+
+<img width="1918" height="1016" alt="image" src="https://github.com/user-attachments/assets/031e8556-94cc-4fc8-96c4-fc3e2f2fb861" />
+
+Question 4: Extract the first 4 characters of each employee's first name.
+
+Answer: COMMAND - `select first_name, substr(first_name,1,4) from employees;`
+
+<img width="1918" height="1016" alt="image" src="https://github.com/user-attachments/assets/078cd763-220f-48f4-8f2f-4a0fa337a839" />
+ 
+Question 5: Show the length of each employee's email address.
+
+Answer: COMMAND - `select first_name,email,length(email) from employees;`
+
+<img width="1918" height="1017" alt="image" src="https://github.com/user-attachments/assets/5975119c-599e-486a-ac8d-50507c2af83f" />
+
+Question 6: Find employees whose first name ends with ‘n’.
+
+Answer: COMMAND - `select first_name from employees where first_name like '_%n';`
+
+<img width="1918" height="1016" alt="image" src="https://github.com/user-attachments/assets/75c13fe4-bf3c-44de-88ac-d111645b50e9" />
+
+Question 7: Find the total number of employees in the Employee Table.
+
+Answer: COMMAND - `select count(employee_id) from employees;`
+
+<img width="821" height="513" alt="image" src="https://github.com/user-attachments/assets/4aec8f94-a7c8-412d-bc12-ccca4ac618e4" />
+
+Question 8: Find the highest salary in the Employee Table.
+
+Answer: COMMAND - `select max(salary) from employees;`
+
+<img width="817" height="513" alt="image" src="https://github.com/user-attachments/assets/08bb4e20-2d00-4aec-b54d-7a45a523bff9" />
+
+Question 9: Find the lowest salary in the Employee Table.
+
+Answer: COMMAND - `select min(salary) from employees;`
+
+<img width="818" height="515" alt="image" src="https://github.com/user-attachments/assets/d8aa5f21-167a-40f5-863c-0c258d901442" />
+
+Question 10: Display the total salary paid to all employees.
+
+Answer: COMMAND - `select sum(salary) from employees;`
+
+<img width="817" height="516" alt="image" src="https://github.com/user-attachments/assets/2e34ab08-3a36-4103-bc54-7065cf941bc1" />
+
+Question 11: Find the average salary in the Employees table. 
+
+Answer: COMMAND - `select avg(salary) from employees;` AND only upto 2 decimal the COMMAND - `select round(avg(salary),2) from employees;`
+
+<img width="877" height="550" alt="image" src="https://github.com/user-attachments/assets/514aecd3-02be-4bdb-870e-a60023c3ab98" />
+
+Question 12: Count how many employees have commission percentages recorded.
+
+Answer: COMMAND - `select count(commission_pct) from employees;`
+
+<img width="816" height="515" alt="image" src="https://github.com/user-attachments/assets/8b72b41c-f640-49ff-bf4b-6517b8570a0b" />
+
+Question 13: Find the number of distinct job IDs in the Employees table.
+
+Answer: COMMAND - `select count(distinct(job_id)) from employees;`
+
+<img width="817" height="512" alt="image" src="https://github.com/user-attachments/assets/e19ffa5e-3ccb-4152-936c-ff8dd0bcbd8e" />
+
+Question 14: Display the total number of departments in the Departments table.
+
+Answer: COMMAND - `select count(distinct(department_id)) from employees;` 
+
+<img width="817" height="513" alt="image" src="https://github.com/user-attachments/assets/aba0cb0f-3be8-4192-8959-03706e0d1859" />
+
+Question 15: Find the sum of all salaries for department 50.
+
+Answer: COMMAND - `select sum(salary) from employees where department_id=50;`
+
+<img width="817" height="513" alt="image" src="https://github.com/user-attachments/assets/d61b6201-5d42-454c-99c8-83cf58d828f2" />
