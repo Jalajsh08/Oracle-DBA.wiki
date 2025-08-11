@@ -14,9 +14,9 @@ Answer: COMMAND - `select first_name,last_name from employees;`
 
 Question 3: Show all employees whose salary greater then 4000 or less then 14000.
 
-Answer: COMMAND - `select * from employees where salary >4000 or salary <14000;`
+Answer: COMMAND - `select * from employees where salary >4000 and salary <14000;`
 
-<img width="1918" height="1017" alt="image" src="https://github.com/user-attachments/assets/b53cfc63-215c-4759-b5a0-94a2bb1300c6" />
+<img width="1918" height="1013" alt="image" src="https://github.com/user-attachments/assets/ed262765-7200-4011-b7be-de4ab7efe653" />
 
 Question 4: List employees whose salary is greater than 5000.
 
