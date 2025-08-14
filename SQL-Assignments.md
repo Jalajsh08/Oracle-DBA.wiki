@@ -211,3 +211,69 @@ Question 15: Find the sum of all salaries for department 50.
 Answer: COMMAND - `select sum(salary) from employees where department_id=50;`
 
 <img width="817" height="513" alt="image" src="https://github.com/user-attachments/assets/d61b6201-5d42-454c-99c8-83cf58d828f2" />
+
+### Assignemnt Number 2 [ 13-Aug-2025 ]
+
+Question 1: Count the total number of employees.
+
+Answer: COMMAND - `select count(employee_id) from employees;`
+
+<img width="655" height="412" alt="image" src="https://github.com/user-attachments/assets/af4975ec-e04e-418e-bb9f-cb5224ab1349" />
+
+Question 2: Get the average salary of all employees.
+
+Answer: COMMAND - `select avg(salary) from employees;` 
+
+<img width="637" height="402" alt="image" src="https://github.com/user-attachments/assets/4a346fd5-19ee-4bd9-88a2-409df7b59a68" />
+
+Question 3: Find the maximum salary in the company.
+
+Answer: COMMAND - `select max(salary) from employees;` 
+
+<img width="656" height="413" alt="image" src="https://github.com/user-attachments/assets/e3b372de-a7c2-4dc5-ae59-dc159221ac33" />
+
+Question 4: Get the minimum salary in department 80.
+
+Answer: COMMAND - `select min(salary) from employees where department_id =80;`
+
+<img width="654" height="413" alt="image" src="https://github.com/user-attachments/assets/f83fc017-9805-462a-a2b4-e3260c674394" />
+
+Question 5: Get total salary paid by each departments.
+
+Answer: COMMAND - `select department_id,sum(salary) from employees group by department_id;`
+
+<img width="654" height="415" alt="image" src="https://github.com/user-attachments/assets/def03ff1-0382-40b6-a84c-d99d7495efd8" />
+
+Question 6: Find number of employees per job title.
+
+Answer: COMMAND - `select job_id,count(employee_id) from employees group by job_id;`
+
+<img width="655" height="413" alt="image" src="https://github.com/user-attachments/assets/7c227bc5-b2a2-49f2-8ec0-4ae79cb33fad" />
+
+Question 7: Get average salary per department.
+
+Answer: COMMAND - `select department_id,avg(salary) from employees group by department_id;`
+
+<img width="657" height="412" alt="image" src="https://github.com/user-attachments/assets/a2098ebb-70da-4a91-8b3b-c49cad7f7dbd" />
+
+Question 8: Show departments with more than 5 employees.
+
+Answer: COMMAND - `select department_id,count(employee_id) from employees group by department_id having count(employee_id)>5;`
+
+<img width="657" height="413" alt="image" src="https://github.com/user-attachments/assets/e7e99b87-076e-4c35-be1b-ab8e040421b8" />
+
+Question 9: Count how many managers exist.
+
+Answer: COMMAND - `select count(distinct(manager_id)) from employees where manager_id is not null;`
+
+<img width="711" height="429" alt="image" src="https://github.com/user-attachments/assets/b991717b-913d-4909-9264-b300252d4c8d" />
+
+Question 10: Get average commission percentage (excluding NULLs).
+
+Answer: COMMAND - `select avg(commission_pct) from employees where commission_pct is not null;`
+
+<img width="712" height="428" alt="image" src="https://github.com/user-attachments/assets/f13ff0bc-31b7-496e-9122-76309216dc46" />
+
+Question 11: Find job ID with highest average salary.
+
+Answer: COMMAND - 
