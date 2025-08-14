@@ -276,4 +276,58 @@ Answer: COMMAND - `select avg(commission_pct) from employees where commission_pc
 
 Question 11: Find job ID with highest average salary.
 
+Answer: COMMAND - select job_id,avg(salary) from employees group by job_id order by avg(salary) desc;
+
+<img width="654" height="413" alt="image" src="https://github.com/user-attachments/assets/99b9f01f-9f7e-4d42-a5e1-f1a5ba9a37f7" />
+
+AND, If we want to see **_only job ID with the highest average salary_** then use `fetch first 1 row only` at the end.
+
+COMMAND - `select job_id,avg(salary) from employees group by job_id order by avg(salary) desc fetch first 1 row only;` 
+
+<img width="639" height="403" alt="image" src="https://github.com/user-attachments/assets/50769ee5-3ef6-4ea8-bdb1-d2a9914296ba" />
+
+Question 12: Show job IDs with more than 3 employees.
+
+Answer: COMMAND - `select count(employee_id), job_id from employees group by job_id having count(employee_id) >3;`
+
+<img width="655" height="414" alt="image" src="https://github.com/user-attachments/assets/9a3fdd92-1fc9-468b-b8ef-d0c5b2c890f6" />
+
+Question 13: Display department-wise minimum and maximum salaries.
+
+Answer: COMMAND - `select department_id,min(salary),max(salary) from employees group by department_id;`
+
+<img width="654" height="415" alt="image" src="https://github.com/user-attachments/assets/43d68326-02b0-4242-9191-6059f6412ea3" />
+
+Question 14: List the total number of departments.
+
+Answer: COMMAND - `select count(distinct(department_id)) from employees;`
+
+<img width="656" height="413" alt="image" src="https://github.com/user-attachments/assets/b65976e3-749b-4b0e-a80e-e753ea7cefe7" />
+
+Question 15: Find department with highest total salary paid.
+
+Answer: COMMAND - `select department_id,sum(salary) from employees group by department_id order by sum(salary) desc;`
+
+<img width="656" height="414" alt="image" src="https://github.com/user-attachments/assets/1d0fb2f8-ae15-4f66-ae6f-1d90ecef5c9f" />
+
+AND, If we want to see **_only department with highest total salary paid_** then use `fetch first 1 row only` at the end.
+
+COMMAND - `select department_id,sum(salary) from employees group by department_id order by sum(salary) desc fetch first 1 row only;`
+
+<img width="656" height="412" alt="image" src="https://github.com/user-attachments/assets/b5789f6a-d4bc-482f-8a80-7a4b3ccb92c3" />
+
+Question 16: Get number of employees hired each year.
+
+Answer: COMMAND - 
+
+
+
+Question 17: List departments where average salary > 5000.
+
+Answer: COMMAND - `select department_id,avg(salary) from employees group by department_id having avg(salary)>5000;`
+
+<img width="656" height="411" alt="image" src="https://github.com/user-attachments/assets/d57307d3-0d3c-4aa7-9b9c-bec74785ba68" />
+
+Question 18: Count employees with and without managers.
+
 Answer: COMMAND - 
