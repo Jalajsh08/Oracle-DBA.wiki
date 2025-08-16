@@ -212,7 +212,7 @@ Answer: COMMAND - `select sum(salary) from employees where department_id=50;`
 
 <img width="817" height="513" alt="image" src="https://github.com/user-attachments/assets/d61b6201-5d42-454c-99c8-83cf58d828f2" />
 
-### Assignemnt Number 2 [ 13-Aug-2025 ]
+### Assignemnt Number 3 [ 13-Aug-2025 ]
 
 Question 1: Count the total number of employees.
 
