@@ -333,3 +333,37 @@ Question 18: Count employees with and without managers.
 Answer: COMMAND - 
 
 #### Assignemnt Number 4 [ 16-Aug-2025 ]
+
+Question 1: Join EMPLOYEES with DEPARTMENTS to show department names.
+
+Answer: COMMAND - `select e.first_name, e.last_name, d.department_name from employees e inner join departments d ON e.department_id = d.department_id;`
+
+<img width="655" height="414" alt="image" src="https://github.com/user-attachments/assets/a5799c1b-5dd6-4a0a-b014-6696a39616dd" />
+
+Question 2: Display employees with their manager’s full name.
+
+Answer: COMMAND - `select e.first_name || ' ' || e.last_name "employee_name", m.first_name || ' ' || m.last_name "manager_name" from employees e inner join employees m on e.manager_id = m.employee_id;`
+
+<img width="656" height="414" alt="image" src="https://github.com/user-attachments/assets/0b7e5576-72a2-4c6a-b257-57bfd2009f98" />
+
+Question 3: Show employee names along with job titles from jobs table.
+
+Answer: COMMAND - `select e.first_name || ' ' || e.last_name "employee_name", j.job_title from employees e inner join jobs j on e.job_id = j.job_id;`
+
+<img width="654" height="413" alt="image" src="https://github.com/user-attachments/assets/3b468f7e-57ff-42ae-9ef3-ff31b83d55d1" />
+
+Question 4: List employees along with department name and location.
+
+Answer: COMMAND - `select e.first_name || ' ' || e.last_name "employee_name", d.department_name, l.city from employees e inner join departments d on e.department_id = d.department_id inner join locations l on d.location_id = l.location_id;`
+
+<img width="871" height="413" alt="image" src="https://github.com/user-attachments/assets/5503c9d6-e46d-42a8-844b-6b32708a6786" />
+
+Question 5: Show employees and the names of their managers (self-join).
+
+Answer: COMMAND - `select e.first_name || ' ' || e.last_name "employee_name", m.first_name || ' ' || m.last_name "manager_name" from employees e left join employees m on e.manager_id = m.employee_id;`
+
+<img width="872" height="412" alt="image" src="https://github.com/user-attachments/assets/536c448c-4c1d-4e3c-907b-50dfb706a130" />
+
+Question 6: Show employees in departments located in 'New York'.
+
+Answer: COMMAND - 
